@@ -68,6 +68,8 @@ http://cd.textfiles.com/hackersencyc/PROGRAMS/ICE101.ZIP
 http://cd.textfiles.com/nightowl/carrs/015A/ICE101.ZIP
 http://cd.textfiles.com/phoenix2/15a/ice101.zip
 http://cd.textfiles.com/phoenixrising/hack-2/ice101.zip
+http://cd.textfiles.com/swextrav1993/disk3/fileutil/ice101.zip
+http://cd.textfiles.com/swinnund/disk3/FILEUTIL/ICE101.ZIP
 # ultra.zip
 http://cd.textfiles.com/carousel344/012/ULTRA.ZIP
 http://cd.textfiles.com/cleanhpvac/ULTRA.ZIP
@@ -175,3 +177,4 @@ https://archive.org/download/total-conversions-for-quake-2/Total_Conversions_for
 # sabdemo.zip
 https://archive.org/download/1000-game-levels-vol-2/1000_Game_Levels_Vol2.iso/DOSARC2/SABDEMO.ZIP
 http://cd.textfiles.com/gigagames3/DOS/DEMOS/SABDEMO.ZIP
+http://cd.textfiles.com/sprintos6/ARCADE/LZ/SABDEMO.ZIP
