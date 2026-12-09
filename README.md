@@ -148,16 +148,27 @@ You can see all research into bots and bot websites here:
 
 An alphabetical list of _newer_ (non-classical) Quake2 bot projects in the modern era, e.g. likely LLM/AI assisted development or ports of older bots to newer Quake 2 engines/projects.
 
+
 | Project Name | Author/s | Project Home |
 | --- | --- | --- |
+| 3ZB2 (KMQuake2 Port) | "Knightmare" | <https://www.markshan.com/knightmare/downloads.htm> |
+| 3ZB2 (Quake II RTX Port) | "tehnetium" | <https://www.moddb.com/mods/3zb2-bots-for-q2rtx> |
+| 3ZB2 (Tasty Spleen Fork) | Tasty Spleen | <https://github.com/tastyspleen/zigock-q2> |
+| 3ZB2 (Yamagi Port) | Yamagi Quake II Team | <https://github.com/yquake2/3zb2> |
 | 3ZB2 ZigFlag | "DirtBagXon" | <https://github.com/DirtBagXon/3zb2-zigflag> |
+| AQtion BOTLIB Bots | "Rektek", AQtion Team | <https://github.com/actionquake/aq2-tng> |
 | Colosseum | "Niehztog" | <https://github.com/Niehztog/colosseum> |
 | Gladiator Bot Restored | "Niehztog" | <https://github.com/Niehztog/gladiator-bot-restored> |
+| kexnav | "Niehztog" | <https://github.com/Niehztog/kexnav> |
 | NewLTK (Action Quake 2 Bot) | "dividebysandwich" | <https://github.com/dividebysandwich/newltk_action_quake2> |
 | PocketBot | "SubCog" | <https://github.com/SubCog/PocketBot> |
-| Q2 Gladiator Bot Botlib Reconstruction | "themuffinator" | <https://github.com/themuffinator/Q2GladBot-Recon> |
+| Q2 Gladiator Bot Botlib Reconstruction | "themuffinator" | <https://github.com/themuffinator/Quake2-Gladiator-Bot> |
 | Q3A Bot Backport for Q2 | "Niehztog" | <https://github.com/Niehztog/q3a_bot_backport_for_q2> |
+| Quake II: Gladiator | Ted Thompson | <https://github.com/TedThompson/Quake-II-Gladiator> |
+| uGladQ2 (Unofficial Gladiator Bot) | "earth-metal" | <https://github.com/earth-metal/ugladq2> |
 | Violator Mod | "ZeTHeR" | <https://q2violatormod.netlify.app/> |
+| Vortex Quake II Bots | Vortex Development Team | <https://github.com/VortexQuake2/Vortex> |
+
 
 ## Help
 
