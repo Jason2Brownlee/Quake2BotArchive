@@ -143,6 +143,22 @@ You can see all research into bots and bot websites here:
 * [Bot Notes](research/bot_notes.txt)
 * [Bots on Quake2 Addon CDs](research/research_quake2_cds.txt)
 
+
+## Modern Quake2 Bots
+
+An alphabetical list of _newer_ (non-classical) Quake2 bot projects in the modern era, e.g. likely LLM/AI assisted development or ports of older bots to newer Quake 2 engines/projects.
+
+| Project Name | Author/s | Project Home |
+| --- | --- | --- |
+| 3ZB2 ZigFlag | "DirtBagXon" | <https://github.com/DirtBagXon/3zb2-zigflag> |
+| Colosseum | "Niehztog" | <https://github.com/Niehztog/colosseum> |
+| Gladiator Bot Restored | "Niehztog" | <https://github.com/Niehztog/gladiator-bot-restored> |
+| NewLTK (Action Quake 2 Bot) | "dividebysandwich" | <https://github.com/dividebysandwich/newltk_action_quake2> |
+| PocketBot | "SubCog" | <https://github.com/SubCog/PocketBot> |
+| Q2 Gladiator Bot Botlib Reconstruction | "themuffinator" | <https://github.com/themuffinator/Q2GladBot-Recon> |
+| Q3A Bot Backport for Q2 | "Niehztog" | <https://github.com/Niehztog/q3a_bot_backport_for_q2> |
+| Violator Mod | "ZeTHeR" | <https://q2violatormod.netlify.app/> |
+
 ## Help
 
 Perhaps you can help to make this archive more complete.
