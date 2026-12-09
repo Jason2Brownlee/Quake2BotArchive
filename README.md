@@ -155,7 +155,6 @@ An alphabetical list of Quake2 bot projects developed or substantially updated i
 | 3ZB2 (Tasty Spleen Fork) | Tasty Spleen | [Repository](https://github.com/tastyspleen/zigock-q2) |
 | 3ZB2 (Yamagi Port) | Yamagi Quake II Team | [Repository](https://github.com/yquake2/3zb2) |
 | 3ZB2 ZigFlag | "DirtBagXon" | [Repository](https://github.com/DirtBagXon/3zb2-zigflag) |
-| AQtion BOTLIB Bots | "Rektek", AQtion Team | [Repository](https://github.com/actionquake/aq2-tng) |
 | Colosseum | "Niehztog" | [Repository](https://github.com/Niehztog/colosseum) |
 | Gladiator Bot Restored | "Niehztog" | [Repository](https://github.com/Niehztog/gladiator-bot-restored) |
 | NewLTK (Action Quake 2 Bot) | "dividebysandwich" | [Repository](https://github.com/dividebysandwich/newltk_action_quake2) |
