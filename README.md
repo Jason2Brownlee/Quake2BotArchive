@@ -159,7 +159,7 @@ An alphabetical list of Quake2 bot projects developed or substantially updated i
 | Colosseum | "Niehztog" | [Repository](https://github.com/Niehztog/colosseum) |
 | Gladiator Bot Restored | "Niehztog" | [Repository](https://github.com/Niehztog/gladiator-bot-restored) |
 | NewLTK (Action Quake 2 Bot) | "dividebysandwich" | [Repository](https://github.com/dividebysandwich/newltk_action_quake2) |
-| PocketBot (Coop) | "SubCog" | [Repository](https://github.com/SubCog/PocketBot) |
+| PocketBot (Coop Bot) | "SubCog" | [Repository](https://github.com/SubCog/PocketBot) |
 | Q2 Gladiator Bot Botlib Reconstruction | "themuffinator" | [Repository](https://github.com/themuffinator/Quake2-Gladiator-Bot) |
 | Q3A Bot Backport for Q2 | "Niehztog" | [Repository](https://github.com/Niehztog/q3a_bot_backport_for_q2) |
 | Quake II: Gladiator | Ted Thompson | [Repository](https://github.com/TedThompson/Quake-II-Gladiator) |
