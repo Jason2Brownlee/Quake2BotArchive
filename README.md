@@ -146,8 +146,7 @@ You can see all research into bots and bot websites here:
 
 ## Modern Quake2 Bots
 
-An alphabetical list of _newer_ (non-classical) Quake2 bot projects in the modern era, e.g. likely LLM/AI assisted development or ports of older bots to newer Quake 2 engines/projects.
-
+An alphabetical list of Quake2 bot projects developed or substantially updated in the modern era. This includes new bot implementations, reconstructions of classical bots, enhancements to existing bots, and compatibility ports targeting modern Quake2 engines and source ports.
 
 | Project Name | Author/s | Project Home |
 | --- | --- | --- |
