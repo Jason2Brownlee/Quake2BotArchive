@@ -159,15 +159,14 @@ An alphabetical list of _newer_ (non-classical) Quake2 bot projects in the moder
 | AQtion BOTLIB Bots | "Rektek", AQtion Team | <https://github.com/actionquake/aq2-tng> |
 | Colosseum | "Niehztog" | <https://github.com/Niehztog/colosseum> |
 | Gladiator Bot Restored | "Niehztog" | <https://github.com/Niehztog/gladiator-bot-restored> |
-| kexnav | "Niehztog" | <https://github.com/Niehztog/kexnav> |
 | NewLTK (Action Quake 2 Bot) | "dividebysandwich" | <https://github.com/dividebysandwich/newltk_action_quake2> |
 | PocketBot | "SubCog" | <https://github.com/SubCog/PocketBot> |
 | Q2 Gladiator Bot Botlib Reconstruction | "themuffinator" | <https://github.com/themuffinator/Quake2-Gladiator-Bot> |
 | Q3A Bot Backport for Q2 | "Niehztog" | <https://github.com/Niehztog/q3a_bot_backport_for_q2> |
 | Quake II: Gladiator | Ted Thompson | <https://github.com/TedThompson/Quake-II-Gladiator> |
-| uGladQ2 (Unofficial Gladiator Bot) | "earth-metal" | <https://github.com/earth-metal/ugladq2> |
 | Violator Mod | "ZeTHeR" | <https://q2violatormod.netlify.app/> |
-| Vortex Quake II Bots | Vortex Development Team | <https://github.com/VortexQuake2/Vortex> |
+| kexnav | "Niehztog" | <https://github.com/Niehztog/kexnav> |
+| uGladQ2 (Unofficial Gladiator Bot) | "earth-metal" | <https://github.com/earth-metal/ugladq2> |
 
 
 ## Help
