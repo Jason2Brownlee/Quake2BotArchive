@@ -162,10 +162,10 @@ An alphabetical list of Quake2 bot projects developed or substantially updated i
 | Q2 Gladiator Bot Botlib Reconstruction | "themuffinator" | [Repository](https://github.com/themuffinator/Quake2-Gladiator-Bot) |
 | Q3A Bot Backport for Q2 | "Niehztog" | [Repository](https://github.com/Niehztog/q3a_bot_backport_for_q2) |
 | Quake II: Gladiator | Ted Thompson | [Repository](https://github.com/TedThompson/Quake-II-Gladiator) |
+| Quake2AI (API) | Matt Parker | [Project Home](https://www.cse.unr.edu/~bdbryant/Quake2AI.html) |
 | Violator Mod | "ZeTHeR" | [Project Home](https://q2violatormod.netlify.app/) |
 | kexnav (NAV3 bot nav) | "Niehztog" | [Repository](https://github.com/Niehztog/kexnav) |
 | uGladQ2 (Unofficial Gladiator Bot) | "earth-metal" | [Repository](https://github.com/earth-metal/ugladq2) |
-
 
 ## Help
 
